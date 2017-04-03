@@ -1,7 +1,7 @@
-<!DOCTYPE html> - declaring the html page
+adding the doctype <!DOCTYPE html> - declaring the html page
 
 LINK
-<a href = "http://www.yahoo.com">Link to Yahoo!</a>
+adding a link <a href = "http://www.yahoo.com">Link to Yahoo!</a>
 
 IMG SOURCE
 
